@@ -4,10 +4,35 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>food-cart</title>
+    <title>food-cart-HELLLO</title>
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
+
+<!-- const handleAddToCart = (newItem) => {
+    setCartItems(prevItems => {
+        const existing = prevItems.find(i => i.id === newItem.id);
+
+        if (existing) {
+            return prevItems.map(i =>
+                i.id === newItem.id
+                    ? { ...i, quantity: i.quantity + newItem.quantity, total: (i.quantity + newItem.quantity) * i.price }
+                    : i
+            );
+        }
+
+        return [...prevItems, newItem];
+    });
+}; -->
+
+<!-- Card.propTypes = {
+  id: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
+  name: PropTypes.string,
+  price: PropTypes.number,
+  img: PropTypes.string,
+  onAddToCart: PropTypes.func,
+} -->
+

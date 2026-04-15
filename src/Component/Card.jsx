@@ -38,12 +38,6 @@ function Card(props) {
   )
 }
 
-Card.propTypes = {
-  id: PropTypes.oneOfType([PropTypes.string, PropTypes.number]),
-  name: PropTypes.string,
-  price: PropTypes.number,
-  img: PropTypes.string,
-  onAddToCart: PropTypes.func,
-}
+
 
 export default Card

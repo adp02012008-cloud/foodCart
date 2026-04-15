@@ -3,7 +3,7 @@ import "./Cart.css";
 
 function Cart({ cartItems }) {
   const totalAmount = cartItems.reduce(
-    (sum, item) => sum + parseInt(item.total),
+    (sum, item) => sum + Number(item.total),
     0
   );
 
@@ -18,7 +18,7 @@ function Cart({ cartItems }) {
             <div className="cart-items-grid">
               {cartItems.map((item, index) => (
                 <div key={item.id + "-" + index} className="cart-item-card">
-                  <h3>Item : {item.name}</h3>
+                  <h3>Item : HELLO{item.name}</h3>
                   <h4>Price : ₹{item.price}</h4>
                   <p>Quantity: {item.quantity}</p>
                   <p>Item Total: ₹{item.total}</p>
